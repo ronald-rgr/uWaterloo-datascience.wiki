@@ -1,0 +1,10 @@
+[Housing Market Indicators](https://www.cmhc-schl.gc.ca/en/data-and-research/data-tables/housing-market-indicators)
+* This one can be downloaded by region in Excel
+* It looks like it has a lot of the fields that would be of interest to tracking trends in each market
+
+[Rental Market Data](https://www.cmhc-schl.gc.ca/en/data-and-research/data-tables/rental-market)
+* This section has much more detailed information on the rental side of the industry
+
+[Household Characteristics](https://www.cmhc-schl.gc.ca/en/data-and-research/data-tables)
+* This has the insights on the demographics/income/etc
+
