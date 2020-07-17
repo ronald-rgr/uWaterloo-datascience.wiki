@@ -8,3 +8,4 @@
 [Household Characteristics](https://www.cmhc-schl.gc.ca/en/data-and-research/data-tables)
 * This has the insights on the demographics/income/etc
 
+[Housing indicators, by tenure including first-time homebuyer status](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610003601)
