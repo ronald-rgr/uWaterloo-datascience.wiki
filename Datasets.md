@@ -9,3 +9,6 @@
 * This has the insights on the demographics/income/etc
 
 [Housing indicators, by tenure including first-time homebuyer status](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610003601)
+
+[MLS Home Price Index](https://www.crea.ca/housing-market-stats/mls-home-price-index/hpi-tool/)
+* An alternative to tracking home prices by region
